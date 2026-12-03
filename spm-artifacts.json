@@ -1,14 +1,14 @@
 {
-  "version": "4.11.3",
+  "version": "4.11.4-beta.1",
   "mode": "repository",
-  "minimumIOS": "11.0",
+  "minimumIOS": "12.0",
   "targetRepository": "\u5916\u7f51",
   "source": {
     "git": "https://github.com/taptap/tapsdk-frameworks.git",
-    "tag": "4.11.3"
+    "tag": "4.11.4-beta.1"
   },
   "minimumSimulatorIOS": "14.0",
-  "podspecMinimumIOS": "11.0",
+  "podspecMinimumIOS": "12.0",
   "products": [
     "TapTapCore",
     "TapTapLogin",
@@ -24,8 +24,8 @@
     "TapTapRep",
     "TapTapBattle"
   ],
-  "manifestSHA256": "f36a31449f8eaea176286432e9026ab61361feb8fba158d3e60e71c906180840",
-  "podspecSHA256": "17f3d13b953791c5da82bc9b0925e29a1f9be3a3e90753d62e9edc7161d03ad5",
+  "manifestSHA256": "5aad64fdcaaa5a0fc4d0b963725b48c5dd235098bd331190ebc61907f2e6be5b",
+  "podspecSHA256": "b2b82dba4925ee54ee3a8db5251d9ba5a40c88c338850f806559beaee1458752",
   "xcode": "Xcode 16.4\nBuild version 16F6",
   "binaries": {
     "THEMISLite": {
@@ -36,7 +36,7 @@
             "arm64"
           ],
           "variant": "device",
-          "minimumIOS": "9.0"
+          "minimumIOS": "12.0"
         },
         {
           "identifier": "ios-arm64_x86_64-simulator",
@@ -45,7 +45,7 @@
             "x86_64"
           ],
           "variant": "simulator",
-          "minimumIOS": "14.0"
+          "minimumIOS": "12.0"
         }
       ]
     },
@@ -57,7 +57,7 @@
             "arm64"
           ],
           "variant": "device",
-          "minimumIOS": "11.0"
+          "minimumIOS": "12.0"
         },
         {
           "identifier": "ios-arm64_x86_64-simulator",
@@ -73,14 +73,6 @@
     "TapTapAchievementSDK": {
       "slices": [
         {
-          "identifier": "ios-arm64",
-          "architectures": [
-            "arm64"
-          ],
-          "variant": "device",
-          "minimumIOS": "11.0"
-        },
-        {
           "identifier": "ios-arm64_x86_64-simulator",
           "architectures": [
             "arm64",
@@ -88,6 +80,14 @@
           ],
           "variant": "simulator",
           "minimumIOS": "14.0"
+        },
+        {
+          "identifier": "ios-arm64",
+          "architectures": [
+            "arm64"
+          ],
+          "variant": "device",
+          "minimumIOS": "12.0"
         }
       ]
     },
@@ -99,7 +99,7 @@
             "arm64"
           ],
           "variant": "device",
-          "minimumIOS": "11.0"
+          "minimumIOS": "12.0"
         },
         {
           "identifier": "ios-arm64_x86_64-simulator",
@@ -115,14 +115,6 @@
     "TapTapCloudSaveSDK": {
       "slices": [
         {
-          "identifier": "ios-arm64",
-          "architectures": [
-            "arm64"
-          ],
-          "variant": "device",
-          "minimumIOS": "11.0"
-        },
-        {
           "identifier": "ios-arm64_x86_64-simulator",
           "architectures": [
             "arm64",
@@ -130,6 +122,14 @@
           ],
           "variant": "simulator",
           "minimumIOS": "14.0"
+        },
+        {
+          "identifier": "ios-arm64",
+          "architectures": [
+            "arm64"
+          ],
+          "variant": "device",
+          "minimumIOS": "12.0"
         }
       ]
     },
@@ -141,7 +141,7 @@
             "arm64"
           ],
           "variant": "device",
-          "minimumIOS": "11.0"
+          "minimumIOS": "12.0"
         },
         {
           "identifier": "ios-arm64_x86_64-simulator",
@@ -157,14 +157,6 @@
     "TapTapCoreSDK": {
       "slices": [
         {
-          "identifier": "ios-arm64",
-          "architectures": [
-            "arm64"
-          ],
-          "variant": "device",
-          "minimumIOS": "11.0"
-        },
-        {
           "identifier": "ios-arm64_x86_64-simulator",
           "architectures": [
             "arm64",
@@ -172,20 +164,20 @@
           ],
           "variant": "simulator",
           "minimumIOS": "14.0"
+        },
+        {
+          "identifier": "ios-arm64",
+          "architectures": [
+            "arm64"
+          ],
+          "variant": "device",
+          "minimumIOS": "12.0"
         }
       ]
     },
     "TapTapGidSDK": {
       "slices": [
         {
-          "identifier": "ios-arm64",
-          "architectures": [
-            "arm64"
-          ],
-          "variant": "device",
-          "minimumIOS": "11.0"
-        },
-        {
           "identifier": "ios-arm64_x86_64-simulator",
           "architectures": [
             "arm64",
@@ -193,20 +185,20 @@
           ],
           "variant": "simulator",
           "minimumIOS": "14.0"
+        },
+        {
+          "identifier": "ios-arm64",
+          "architectures": [
+            "arm64"
+          ],
+          "variant": "device",
+          "minimumIOS": "12.0"
         }
       ]
     },
     "TapTapKingfisher": {
       "slices": [
         {
-          "identifier": "ios-arm64",
-          "architectures": [
-            "arm64"
-          ],
-          "variant": "device",
-          "minimumIOS": "11.0"
-        },
-        {
           "identifier": "ios-arm64_x86_64-simulator",
           "architectures": [
             "arm64",
@@ -214,6 +206,14 @@
           ],
           "variant": "simulator",
           "minimumIOS": "14.0"
+        },
+        {
+          "identifier": "ios-arm64",
+          "architectures": [
+            "arm64"
+          ],
+          "variant": "device",
+          "minimumIOS": "12.0"
         }
       ]
     },
@@ -225,7 +225,7 @@
             "arm64"
           ],
           "variant": "device",
-          "minimumIOS": "11.0"
+          "minimumIOS": "12.0"
         },
         {
           "identifier": "ios-arm64_x86_64-simulator",
@@ -246,7 +246,7 @@
             "arm64"
           ],
           "variant": "device",
-          "minimumIOS": "11.0"
+          "minimumIOS": "12.0"
         },
         {
           "identifier": "ios-arm64_x86_64-simulator",
@@ -267,7 +267,7 @@
             "arm64"
           ],
           "variant": "device",
-          "minimumIOS": "11.0"
+          "minimumIOS": "12.0"
         },
         {
           "identifier": "ios-arm64_x86_64-simulator",
@@ -297,21 +297,13 @@
             "arm64"
           ],
           "variant": "device",
-          "minimumIOS": "11.0"
+          "minimumIOS": "12.0"
         }
       ]
     },
     "TapTapProfileSDK": {
       "slices": [
         {
-          "identifier": "ios-arm64",
-          "architectures": [
-            "arm64"
-          ],
-          "variant": "device",
-          "minimumIOS": "11.0"
-        },
-        {
           "identifier": "ios-arm64_x86_64-simulator",
           "architectures": [
             "arm64",
@@ -319,12 +311,28 @@
           ],
           "variant": "simulator",
           "minimumIOS": "14.0"
+        },
+        {
+          "identifier": "ios-arm64",
+          "architectures": [
+            "arm64"
+          ],
+          "variant": "device",
+          "minimumIOS": "12.0"
         }
       ]
     },
     "TapTapRelationLiteSDK": {
       "slices": [
         {
+          "identifier": "ios-arm64",
+          "architectures": [
+            "arm64"
+          ],
+          "variant": "device",
+          "minimumIOS": "12.0"
+        },
+        {
           "identifier": "ios-arm64_x86_64-simulator",
           "architectures": [
             "arm64",
@@ -332,28 +340,12 @@
           ],
           "variant": "simulator",
           "minimumIOS": "14.0"
-        },
-        {
-          "identifier": "ios-arm64",
-          "architectures": [
-            "arm64"
-          ],
-          "variant": "device",
-          "minimumIOS": "11.0"
         }
       ]
     },
     "TapTapRelationSDK": {
       "slices": [
         {
-          "identifier": "ios-arm64",
-          "architectures": [
-            "arm64"
-          ],
-          "variant": "device",
-          "minimumIOS": "11.0"
-        },
-        {
           "identifier": "ios-arm64_x86_64-simulator",
           "architectures": [
             "arm64",
@@ -361,6 +353,14 @@
           ],
           "variant": "simulator",
           "minimumIOS": "14.0"
+        },
+        {
+          "identifier": "ios-arm64",
+          "architectures": [
+            "arm64"
+          ],
+          "variant": "device",
+          "minimumIOS": "12.0"
         }
       ]
     },
@@ -381,20 +381,12 @@
             "arm64"
           ],
           "variant": "device",
-          "minimumIOS": "11.0"
+          "minimumIOS": "12.0"
         }
       ]
     },
     "TapTapSDKBridgeCore": {
       "slices": [
-        {
-          "identifier": "ios-arm64",
-          "architectures": [
-            "arm64"
-          ],
-          "variant": "device",
-          "minimumIOS": "11.0"
-        },
         {
           "identifier": "ios-arm64_x86_64-simulator",
           "architectures": [
@@ -403,6 +395,14 @@
           ],
           "variant": "simulator",
           "minimumIOS": "14.0"
+        },
+        {
+          "identifier": "ios-arm64",
+          "architectures": [
+            "arm64"
+          ],
+          "variant": "device",
+          "minimumIOS": "12.0"
         }
       ]
     },
@@ -414,7 +414,7 @@
             "arm64"
           ],
           "variant": "device",
-          "minimumIOS": "11.0"
+          "minimumIOS": "12.0"
         },
         {
           "identifier": "ios-arm64_x86_64-simulator",

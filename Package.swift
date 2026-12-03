@@ -1,10 +1,10 @@
 // swift-tools-version:5.3
 import PackageDescription
 
-// Generated for TapTapSDK 4.11.3; see spm-artifacts.json for build metadata.
+// Generated for TapTapSDK 4.11.4-beta.1; see spm-artifacts.json for build metadata.
 let package = Package(
     name: "TapTapSDK",
-    platforms: [.iOS("11.0")],
+    platforms: [.iOS("12.0")],
     products: [
         .library(name: "TapTapCore", targets: ["TapTapCoreSupport"]),
         .library(name: "TapTapLogin", targets: ["TapTapLoginSupport"]),
